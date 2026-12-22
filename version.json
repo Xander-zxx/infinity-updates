@@ -1,0 +1,7 @@
+{
+  "version": "1.2.8",
+  "notes": "应用内更新按钮：设置→软件更新检查更新，有新版点立即更新自动下载安装重启，账号登录保留。",
+  "url": "https://github.com/Xander-zxx/infinity-updates/releases/download/v1.2.8/infinity-Setup-1.2.8.exe",
+  "sha256": "f65dcd75253bc7be3db7614acaa900e2c5e207c5e20949956fa4bf5e68210be1",
+  "size": 86354106
+}
