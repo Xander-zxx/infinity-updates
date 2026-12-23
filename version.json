@@ -1,20 +1,20 @@
 {
-  "version": "1.3.7",
-  "notes": "去掉气泡样式恢复统一气泡、群聊新对话后等输入框加载修复",
-  "url": "https://github.com/Xander-zxx/infinity-updates/releases/download/v1.3.7/infinity-Setup-1.3.7.exe",
-  "sha256": "66d853b9e2fa787289e6b52a1d2e4eeebff440c349dc1a5763f9f27ffb692627",
-  "size": 122038427,
+  "version": "1.3.8",
+  "notes": "v1.3.8：店铺数据看板（抖店收支概况+待发货，实时/近1/7/30天+自定义日期；微信小店经营概览+曲线，今天/昨天/近7/30天+自定义）、应用内多标签页顶部选页面（抖店登录主页面内开标签，不弹小窗）、应用页空白压缩小字去掉网页多占、自定义应用（官网图标）、店铺头像作左轨图标、群聊窗口修复、左轨去掉绿点红数字、亮色淡字修复、AI操控回复修复、多屏可开应用、内置浏览器版本提示",
+  "url": "https://github.com/Xander-zxx/infinity-updates/releases/download/v1.3.8/infinity-Setup-1.3.8.exe",
+  "sha256": "4c1147ea426350d13163c20409d86b8aa78040024b816da20a8fe4ff4bfd5c78",
+  "size": 122061159,
   "mirrors": [
     "https://gh-proxy.org/",
     "https://gh-proxy.com/",
     "https://ghproxy.net/"
   ],
   "delta": {
-    "from": "1.3.6",
-    "url": "https://github.com/Xander-zxx/infinity-updates/releases/download/v1.3.7/infinity-delta-1.3.6-1.3.7.zip",
-    "sha256": "6af945ab30fbaf1a3d52aa248e29908cd249fbb1e599e44154328ac8dc554ced",
-    "size": 458371,
-    "asarSha256": "7b847e01a26f5ac634b697babe14969a6de7095b1fccc3f9c8a80535d01bb4d3",
+    "from": "1.3.7",
+    "url": "https://github.com/Xander-zxx/infinity-updates/releases/download/v1.3.8/infinity-delta-1.3.7-1.3.8.zip",
+    "sha256": "1d712d215f0ff8b5b2b55816ed2fdf44603bc21a013ea7e5e5e987244eb7718d",
+    "size": 490863,
+    "asarSha256": "bdc4c0e01842a593e05499ead88170f4632f3b2ddcf7d3460ae20f473be5dd62",
     "mirrors": [
       "https://gh-proxy.org/",
       "https://gh-proxy.com/",
