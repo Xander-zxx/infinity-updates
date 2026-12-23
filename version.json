@@ -1,20 +1,20 @@
 {
-  "version": "1.3.5",
-  "notes": "去掉 Muse 额度读取，账号卡不再显示额度",
-  "url": "https://github.com/Xander-zxx/infinity-updates/releases/download/v1.3.5/infinity-Setup-1.3.5.exe",
-  "sha256": "86d0686fff44124719fdc30c89ffac0866664b634beca6efd7140691eca5cfd0",
-  "size": 122030761,
+  "version": "1.3.6",
+  "notes": "代理全局/规则/直连、检测走代理、群聊填框与新对话、气泡样式、多主题自定义、排版对比度修复",
+  "url": "https://github.com/Xander-zxx/infinity-updates/releases/download/v1.3.6/infinity-Setup-1.3.6.exe",
+  "sha256": "c460ca4ce647e535ab65379b72ba867bfa14d2c5983cd2592a330594628762ae",
+  "size": 122038908,
   "mirrors": [
     "https://gh-proxy.org/",
     "https://gh-proxy.com/",
     "https://ghproxy.net/"
   ],
   "delta": {
-    "from": "1.3.4",
-    "url": "https://github.com/Xander-zxx/infinity-updates/releases/download/v1.3.5/infinity-delta-1.3.4-1.3.5.zip",
-    "sha256": "dcf31c4c61f28791b883b0c676dbfcc6afd60efc160e15bf7f75a12072c6dc30",
-    "size": 447808,
-    "asarSha256": "5c7c56b60b2921246a611c88422dd151500f2d38d0efc8cc938bdff6c11ebd8b",
+    "from": "1.3.5",
+    "url": "https://github.com/Xander-zxx/infinity-updates/releases/download/v1.3.6/infinity-delta-1.3.5-1.3.6.zip",
+    "sha256": "7727fe7f3f6e2b3ed3352f05e9f7b031b563976901bc8036a9029a7d25069092",
+    "size": 458915,
+    "asarSha256": "7bd60ff3ffa7e29acb5e15ec8924ac01559df24a5aefe4ce5676296fbe288890",
     "mirrors": [
       "https://gh-proxy.org/",
       "https://gh-proxy.com/",
