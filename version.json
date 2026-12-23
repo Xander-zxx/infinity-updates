@@ -1,20 +1,20 @@
 {
-  "version": "1.3.4",
-  "notes": "Muse额度多路读取、群聊栏同宽、完成排序与角标、Google登录修复（身份一致+passkey关闭）",
-  "url": "https://github.com/Xander-zxx/infinity-updates/releases/download/v1.3.4/infinity-Setup-1.3.4.exe",
-  "sha256": "532ad39620475bd949577029e40fc968e7c509f2077e80093487641f6abed027",
-  "size": 122039242,
+  "version": "1.3.5",
+  "notes": "去掉 Muse 额度读取，账号卡不再显示额度",
+  "url": "https://github.com/Xander-zxx/infinity-updates/releases/download/v1.3.5/infinity-Setup-1.3.5.exe",
+  "sha256": "86d0686fff44124719fdc30c89ffac0866664b634beca6efd7140691eca5cfd0",
+  "size": 122030761,
   "mirrors": [
     "https://gh-proxy.org/",
     "https://gh-proxy.com/",
     "https://ghproxy.net/"
   ],
   "delta": {
-    "from": "1.3.3",
-    "url": "https://github.com/Xander-zxx/infinity-updates/releases/download/v1.3.4/infinity-delta-1.3.3-1.3.4.zip",
-    "sha256": "7e782f2ac0d66282fb6b93edd0703e6d4fd07378e3c687d71baf0c05ca86793f",
-    "size": 459279,
-    "asarSha256": "f1cf521b5c0158210d4eb181da2d68d5c70d2b001c9f5e2802a897930041c213",
+    "from": "1.3.4",
+    "url": "https://github.com/Xander-zxx/infinity-updates/releases/download/v1.3.5/infinity-delta-1.3.4-1.3.5.zip",
+    "sha256": "dcf31c4c61f28791b883b0c676dbfcc6afd60efc160e15bf7f75a12072c6dc30",
+    "size": 447808,
+    "asarSha256": "5c7c56b60b2921246a611c88422dd151500f2d38d0efc8cc938bdff6c11ebd8b",
     "mirrors": [
       "https://gh-proxy.org/",
       "https://gh-proxy.com/",
