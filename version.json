@@ -1,24 +1,24 @@
 {
-  "version": "1.4.6",
-  "notes": "v1.4.6：收起按钮再改小（展开时贴右边缘 10x36 小凸起，账号栏/创作台栏同样，收起凸起高 36，不覆盖账号/模型）",
-  "url": "https://github.com/Xander-zxx/infinity-updates/releases/download/v1.4.6/infinity-Setup-1.4.6.exe",
-  "sha256": "dce250dc7e027901b74db05c97f702a24908dce0682342dd0f61173362b684a4",
-  "size": 122074605,
+  "delta": {
+    "asarSha256": "b235744f966c1fa64a992923b5f6794f659d671d94d090498a7955fa12ecaf05",
+    "from": "1.4.6",
+    "mirrors": [
+      "https://gh-proxy.org/",
+      "https://gh-proxy.com/",
+      "https://ghproxy.net/"
+    ],
+    "sha256": "2e61fce3ffc352f93f01668e79b2683eaf1a423a5c250c73a155c124bea766f9",
+    "size": 527713,
+    "url": "https://github.com/Xander-zxx/infinity-updates/releases/download/v1.4.7/infinity-delta-1.4.6-1.4.7.zip"
+  },
   "mirrors": [
     "https://gh-proxy.org/",
     "https://gh-proxy.com/",
     "https://ghproxy.net/"
   ],
-  "delta": {
-    "from": "1.4.5",
-    "url": "https://github.com/Xander-zxx/infinity-updates/releases/download/v1.4.6/infinity-delta-1.4.5-1.4.6.zip",
-    "sha256": "d7b7edaf698d243bec974993d87b0686ff6c66e70c0368afba718c32fb0114a7",
-    "size": 510169,
-    "asarSha256": "15a25f1bfd935bfc9bc393ae7a22b6b00ba77620adaad59561ba495ed0b3b524",
-    "mirrors": [
-      "https://gh-proxy.org/",
-      "https://gh-proxy.com/",
-      "https://ghproxy.net/"
-    ]
-  }
+  "notes": "v1.4.7：Muse 远程操控最小版——设置→「Muse 操控」打开开关、复制配对码发给 Muse，Muse 就能在这台电脑打开店铺后台读数（只打开+读数，高风险动作拒绝，指令加密经中继转发，默认关）",
+  "sha256": "d083f360729377a6a02214019d0c83d897e81c22e41a8551588dc00cd6dd778a",
+  "size": 122087283,
+  "url": "https://github.com/Xander-zxx/infinity-updates/releases/download/v1.4.7/infinity-Setup-1.4.7.exe",
+  "version": "1.4.7"
 }
