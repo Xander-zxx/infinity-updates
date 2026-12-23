@@ -1,20 +1,20 @@
 {
-  "version": "1.3.6",
-  "notes": "代理全局/规则/直连、检测走代理、群聊填框与新对话、气泡样式、多主题自定义、排版对比度修复",
-  "url": "https://github.com/Xander-zxx/infinity-updates/releases/download/v1.3.6/infinity-Setup-1.3.6.exe",
-  "sha256": "c460ca4ce647e535ab65379b72ba867bfa14d2c5983cd2592a330594628762ae",
-  "size": 122038908,
+  "version": "1.3.7",
+  "notes": "去掉气泡样式恢复统一气泡、群聊新对话后等输入框加载修复",
+  "url": "https://github.com/Xander-zxx/infinity-updates/releases/download/v1.3.7/infinity-Setup-1.3.7.exe",
+  "sha256": "66d853b9e2fa787289e6b52a1d2e4eeebff440c349dc1a5763f9f27ffb692627",
+  "size": 122038427,
   "mirrors": [
     "https://gh-proxy.org/",
     "https://gh-proxy.com/",
     "https://ghproxy.net/"
   ],
   "delta": {
-    "from": "1.3.5",
-    "url": "https://github.com/Xander-zxx/infinity-updates/releases/download/v1.3.6/infinity-delta-1.3.5-1.3.6.zip",
-    "sha256": "7727fe7f3f6e2b3ed3352f05e9f7b031b563976901bc8036a9029a7d25069092",
-    "size": 458915,
-    "asarSha256": "7bd60ff3ffa7e29acb5e15ec8924ac01559df24a5aefe4ce5676296fbe288890",
+    "from": "1.3.6",
+    "url": "https://github.com/Xander-zxx/infinity-updates/releases/download/v1.3.7/infinity-delta-1.3.6-1.3.7.zip",
+    "sha256": "6af945ab30fbaf1a3d52aa248e29908cd249fbb1e599e44154328ac8dc554ced",
+    "size": 458371,
+    "asarSha256": "7b847e01a26f5ac634b697babe14969a6de7095b1fccc3f9c8a80535d01bb4d3",
     "mirrors": [
       "https://gh-proxy.org/",
       "https://gh-proxy.com/",
