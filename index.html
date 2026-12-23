@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>∞ — 多 AI 多账号，一台电脑全装下</title>
+<meta name="description" content="∞ Windows 桌面工具：多 AI 模型与应用多账号隔离登录，群聊同时发送，AI 操控应用，应用内一键更新。免费下载。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2367e8f9'/%3E%3Cstop offset='.5' stop-color='%23a78bfa'/%3E%3Cstop offset='1' stop-color='%23f472b6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ctext x='50' y='72' font-size='72' text-anchor='middle' fill='url(%23g)' font-family='sans-serif' font-weight='700'%3E%E2%88%9E%3C/text%3E%3C/svg%3E">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:"Segoe UI","PingFang SC","Microsoft YaHei",system-ui,sans-serif;color:#eef2ff;min-height:100vh;
+    background:radial-gradient(900px 520px at 15% -5%,rgba(56,189,248,.35),transparent 60%),
+               radial-gradient(820px 520px at 88% 8%,rgba(167,139,250,.38),transparent 60%),
+               radial-gradient(760px 560px at 50% 108%,rgba(244,114,182,.26),transparent 60%),
+               linear-gradient(160deg,#0b1026,#141a3d 55%,#1b1140);}
+  .wrap{max-width:1060px;margin:0 auto;padding:28px 20px 56px}
+  nav{display:flex;align-items:center;justify-content:space-between;padding:6px 2px 34px}
+  .brand{font-size:30px;font-weight:800;letter-spacing:.02em}
+  .brand span{background:linear-gradient(90deg,#67e8f9,#a78bfa,#f472b6);-webkit-background-clip:text;background-clip:text;color:transparent}
+  nav a{color:#c7d2fe;text-decoration:none;font-size:14px}
+  .hero{text-align:center;padding:26px 10px 8px}
+  .logo{font-size:118px;line-height:1;font-weight:800;background:linear-gradient(100deg,#67e8f9,#818cf8 45%,#e879f9 80%,#f472b6);
+    -webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 10px 34px rgba(129,140,248,.45))}
+  h1{font-size:clamp(28px,5vw,44px);margin:14px 0 12px;letter-spacing:.01em}
+  .sub{color:#c7d2fe;font-size:clamp(15px,2.4vw,18px);line-height:1.7;max-width:640px;margin:0 auto}
+  .glass{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:22px;
+    backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:0 18px 50px rgba(2,6,23,.35)}
+  .dl{max-width:640px;margin:34px auto 0;padding:26px 24px;text-align:center}
+  .ver{color:#a5b4fc;font-size:14px;margin-bottom:14px}
+  .btn{display:inline-block;text-decoration:none;color:#0b1026;font-weight:800;font-size:18px;
+    background:linear-gradient(90deg,#67e8f9,#a78bfa,#f472b6);padding:15px 42px;border-radius:999px;
+    box-shadow:0 12px 34px rgba(167,139,250,.45);transition:transform .15s}
+  .btn:hover{transform:translateY(-2px)}
+  .mirrors{margin-top:16px;font-size:13.5px;color:#a5b4fc;line-height:2}
+  .mirrors a{color:#e0e7ff;text-decoration:none;border-bottom:1px dotted rgba(224,231,255,.5);margin:0 6px;white-space:nowrap}
+  .note{margin-top:10px;font-size:12.5px;color:#8b93b8;line-height:1.7}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:44px}
+  .card{padding:22px}
+  .card h3{font-size:17px;margin-bottom:8px}
+  .card p{color:#c7d2fe;font-size:14px;line-height:1.75}
+  .steps{margin-top:16px;padding:24px}
+  .steps h2{font-size:19px;margin-bottom:12px}
+  .steps ol{margin-left:20px;color:#c7d2fe;font-size:14.5px;line-height:2}
+  footer{text-align:center;color:#8b93b8;font-size:13px;margin-top:44px;line-height:1.9}
+  footer a{color:#c7d2fe}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <div class="brand"><span>∞</span></div>
+    <a href="https://github.com/Xander-zxx/infinity-updates/releases">历史版本</a>
+  </nav>
+
+  <section class="hero">
+    <div class="logo">∞</div>
+    <h1>多 AI 多账号，一台电脑全装下</h1>
+    <p class="sub">不同 AI 模型、不同应用的多个账号隔离登录，互不串号；拉群一句话同时发给所有 AI，看它们一起回答。</p>
+
+    <div class="glass dl">
+      <div class="ver" id="ver">Windows 版 · v1.3.7 · 约 116 MB</div>
+      <a class="btn" id="main-dl" href="https://gh-proxy.org/https://github.com/Xander-zxx/infinity-updates/releases/download/v1.3.7/infinity-Setup-1.3.7.exe">免费下载 Windows 版</a>
+      <div class="mirrors">
+        下载慢或打不开，换一条线路：
+        <a id="m1" href="https://gh-proxy.com/https://github.com/Xander-zxx/infinity-updates/releases/download/v1.3.7/infinity-Setup-1.3.7.exe">线路二</a>
+        <a id="m2" href="https://ghproxy.net/https://github.com/Xander-zxx/infinity-updates/releases/download/v1.3.7/infinity-Setup-1.3.7.exe">线路三</a>
+        <a id="m3" href="https://github.com/Xander-zxx/infinity-updates/releases/download/v1.3.7/infinity-Setup-1.3.7.exe">GitHub 直连</a>
+      </div>
+      <p class="note">装好后在应用里点「检查更新」就能升新版，不用再来网页下载，账号登录不会丢。</p>
+    </div>
+  </section>
+
+  <section class="grid">
+    <div class="glass card"><h3>多账号隔离</h3><p>每个账号独立登录、互不干扰。想加哪个 AI、哪个应用，填网址就能加，自动用官网图标和名字。</p></div>
+    <div class="glass card"><h3>群聊同时发送</h3><p>把几个 AI 拉进一个群，一句话同时发出去，回复并排看，谁答得好一目了然。</p></div>
+    <div class="glass card"><h3>AI 操控应用</h3><p>授权后，选一个 AI 当大脑，就能让它看应用页面、点按钮、填内容、滚动页面。</p></div>
+    <div class="glass card"><h3>多屏打开</h3><p>应用和 AI 都能多屏并排打开，大小自由调节，一边看一边聊。</p></div>
+    <div class="glass card"><h3>本地账号与备份</h3><p>本地注册登录、锁屏、多人隔离；账号可以备份导出，换电脑导入就能恢复。</p></div>
+    <div class="glass card"><h3>应用内更新</h3><p>新版发布后在应用里一键更新，国内镜像加速，小更新只下几百 KB。</p></div>
+  </section>
+
+  <section class="glass steps">
+    <h2>怎么装</h2>
+    <ol>
+      <li>点上面的按钮下载安装包</li>
+      <li>双击安装，装完自动打开</li>
+      <li>添加你想用的 AI 或应用，登录各自的账号就能用</li>
+    </ol>
+  </section>
+
+  <footer>
+    ∞ · Windows 桌面版<br>
+    更新与历史版本在 <a href="https://github.com/Xander-zxx/infinity-updates/releases">GitHub</a>
+  </footer>
+</div>
+<script>
+  // 版本以同目录 version.json 为准，新版发布后本页自动指向新安装包
+  fetch('./version.json', {cache:'no-store'}).then(r => r.ok ? r.json() : null).then(v => {
+    if (!v || !v.url || !v.version) return;
+    var mb = v.size ? ' · 约 ' + Math.round(v.size/1048576) + ' MB' : '';
+    document.getElementById('ver').textContent = 'Windows 版 · v' + v.version + mb;
+    var mirrors = (v.mirrors && v.mirrors.length) ? v.mirrors : ['https://gh-proxy.org/','https://gh-proxy.com/','https://ghproxy.net/'];
+    document.getElementById('main-dl').href = mirrors[0] + v.url;
+    if (mirrors[1]) document.getElementById('m1').href = mirrors[1] + v.url;
+    if (mirrors[2]) document.getElementById('m2').href = mirrors[2] + v.url;
+    document.getElementById('m3').href = v.url;
+  }).catch(function(){});
+</script>
+</body>
+</html>
