@@ -1,16 +1,24 @@
 {
-  "version": "1.4.4",
-  "notes": "v1.4.4：账号栏宽度适当（236px，能放下账号名即可）",
-  "url": "https://github.com/Xander-zxx/infinity-updates/releases/download/v1.4.4/infinity-Setup-1.4.4.exe",
-  "sha256": "9aae7107302454a23fabcf7894cabd5875fbcba0c45bbee180fb761d9ed23644",
-  "size": 122072585,
-  "mirrors": ["https://gh-proxy.org/", "https://gh-proxy.com/", "https://ghproxy.net/"],
+  "version": "1.4.6",
+  "notes": "v1.4.6：收起按钮再改小（展开时贴右边缘 10x36 小凸起，账号栏/创作台栏同样，收起凸起高 36，不覆盖账号/模型）",
+  "url": "https://github.com/Xander-zxx/infinity-updates/releases/download/v1.4.6/infinity-Setup-1.4.6.exe",
+  "sha256": "dce250dc7e027901b74db05c97f702a24908dce0682342dd0f61173362b684a4",
+  "size": 122074605,
+  "mirrors": [
+    "https://gh-proxy.org/",
+    "https://gh-proxy.com/",
+    "https://ghproxy.net/"
+  ],
   "delta": {
-    "from": "1.4.3",
-    "url": "https://github.com/Xander-zxx/infinity-updates/releases/download/v1.4.4/infinity-delta-1.4.3-1.4.4.zip",
-    "sha256": "1832f63aeab82f8efc5b5475e44c0127e71b89da0957c7071e0df11337163496",
-    "size": 507400,
-    "asarSha256": "7052e7906f47e8d4732062cd316ea4e507e70e7c4b58988b54ccf33fc4b05557",
-    "mirrors": ["https://gh-proxy.org/", "https://gh-proxy.com/", "https://ghproxy.net/"]
+    "from": "1.4.5",
+    "url": "https://github.com/Xander-zxx/infinity-updates/releases/download/v1.4.6/infinity-delta-1.4.5-1.4.6.zip",
+    "sha256": "d7b7edaf698d243bec974993d87b0686ff6c66e70c0368afba718c32fb0114a7",
+    "size": 510169,
+    "asarSha256": "15a25f1bfd935bfc9bc393ae7a22b6b00ba77620adaad59561ba495ed0b3b524",
+    "mirrors": [
+      "https://gh-proxy.org/",
+      "https://gh-proxy.com/",
+      "https://ghproxy.net/"
+    ]
   }
 }
