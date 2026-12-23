@@ -1,20 +1,20 @@
 {
-  "version": "1.3.8",
-  "notes": "v1.3.8：店铺数据看板（抖店收支概况+待发货，实时/近1/7/30天+自定义日期；微信小店经营概览+曲线，今天/昨天/近7/30天+自定义）、应用内多标签页顶部选页面（抖店登录主页面内开标签，不弹小窗）、应用页空白压缩小字去掉网页多占、自定义应用（官网图标）、店铺头像作左轨图标、群聊窗口修复、左轨去掉绿点红数字、亮色淡字修复、AI操控回复修复、多屏可开应用、内置浏览器版本提示",
-  "url": "https://github.com/Xander-zxx/infinity-updates/releases/download/v1.3.8/infinity-Setup-1.3.8.exe",
-  "sha256": "4c1147ea426350d13163c20409d86b8aa78040024b816da20a8fe4ff4bfd5c78",
-  "size": 122061159,
+  "version": "1.4.0",
+  "notes": "v1.4.0：应用标签首页作主页官网不占标签、登录后直达后台、顶栏去掉冗余标签页面标签放顶栏、每个应用可选开/关标签页、群聊输入@弹成员选择、群聊发送全通加固、账号列表收起缩到最左无空框、聊天里发指令直接操控应用/模型不用去面板",
+  "url": "https://github.com/Xander-zxx/infinity-updates/releases/download/v1.4.0/infinity-Setup-1.4.0.exe",
+  "sha256": "52e6d083263f1881886293a958c6e0d34bfba005b7a0e71e9e1da4261030fa64",
+  "size": 122070114,
   "mirrors": [
     "https://gh-proxy.org/",
     "https://gh-proxy.com/",
     "https://ghproxy.net/"
   ],
   "delta": {
-    "from": "1.3.7",
-    "url": "https://github.com/Xander-zxx/infinity-updates/releases/download/v1.3.8/infinity-delta-1.3.7-1.3.8.zip",
-    "sha256": "1d712d215f0ff8b5b2b55816ed2fdf44603bc21a013ea7e5e5e987244eb7718d",
-    "size": 490863,
-    "asarSha256": "bdc4c0e01842a593e05499ead88170f4632f3b2ddcf7d3460ae20f473be5dd62",
+    "from": "1.3.9",
+    "url": "https://github.com/Xander-zxx/infinity-updates/releases/download/v1.4.0/infinity-delta-1.3.9-1.4.0.zip",
+    "sha256": "b46c0e493eacc909a9fb075a0029bc82bfb4f451ce16e12eea6ae635800ea3aa",
+    "size": 504047,
+    "asarSha256": "9ddd0345992e5d8bd8c46a917a20afb4004de02c531bb2017eb0e95cdca99cb2",
     "mirrors": [
       "https://gh-proxy.org/",
       "https://gh-proxy.com/",
