@@ -1,20 +1,20 @@
 {
-  "version": "1.3.2",
-  "notes": "增量更新、账号备份恢复、群聊输入框改版",
-  "url": "https://github.com/Xander-zxx/infinity-updates/releases/download/v1.3.2/infinity-Setup-1.3.2.exe",
-  "sha256": "75faa3c582afbc2aa7ad0aa68b6ddac435758c3c5756e67ce9b08b82a8e3b385",
-  "size": 122028944,
+  "version": "1.3.3",
+  "notes": "群聊输入框对齐、全界面对齐检查、Muse额度读取修复",
+  "url": "https://github.com/Xander-zxx/infinity-updates/releases/download/v1.3.3/infinity-Setup-1.3.3.exe",
+  "sha256": "04f12b76d7aab04cbc47565d02871238f877a52443cc029376f6f068fdb75778",
+  "size": 122030804,
   "mirrors": [
     "https://gh-proxy.org/",
     "https://gh-proxy.com/",
     "https://ghproxy.net/"
   ],
   "delta": {
-    "from": "1.3.1",
-    "url": "https://github.com/Xander-zxx/infinity-updates/releases/download/v1.3.2/infinity-delta-1.3.1-1.3.2.zip",
-    "sha256": "843f4785484af46f391e2328b425c06cf02fd0cfc47f80feee3d60354dca9a73",
-    "size": 444377,
-    "asarSha256": "5d06a7e7af9fda5b6c30404a0f019af00983ec23e35f2c3abdc62441f78355a0",
+    "from": "1.3.2",
+    "url": "https://github.com/Xander-zxx/infinity-updates/releases/download/v1.3.3/infinity-delta-1.3.2-1.3.3.zip",
+    "sha256": "864b4f2aad1292ea973a4b8ced193c3de2bb97a10a78b393927a49de529a25ea",
+    "size": 447262,
+    "asarSha256": "c95c1c5df30d0cfef1e2053a5584ff8705780a0c42b1cb6015a402f464660d5b",
     "mirrors": [
       "https://gh-proxy.org/",
       "https://gh-proxy.com/",
