@@ -1,24 +1,24 @@
 {
   "delta": {
-    "asarSha256": "b235744f966c1fa64a992923b5f6794f659d671d94d090498a7955fa12ecaf05",
-    "from": "1.4.6",
+    "asarSha256": "242cf7e51906d92f8d3d27a8d7a08659026988016eb63dc4863c5c9fcfb8fc30",
+    "from": "1.4.7",
     "mirrors": [
       "https://gh-proxy.org/",
       "https://gh-proxy.com/",
       "https://ghproxy.net/"
     ],
-    "sha256": "2e61fce3ffc352f93f01668e79b2683eaf1a423a5c250c73a155c124bea766f9",
-    "size": 527713,
-    "url": "https://github.com/Xander-zxx/infinity-updates/releases/download/v1.4.7/infinity-delta-1.4.6-1.4.7.zip"
+    "sha256": "9caa22e0d1bf47aabc4d7f9d41e78d05509ddbf6c48752960613724fc43cf324",
+    "size": 532559,
+    "url": "https://github.com/Xander-zxx/infinity-updates/releases/download/v1.4.8/infinity-delta-1.4.7-1.4.8.zip"
   },
   "mirrors": [
     "https://gh-proxy.org/",
     "https://gh-proxy.com/",
     "https://ghproxy.net/"
   ],
-  "notes": "v1.4.7：Muse 远程操控最小版——设置→「Muse 操控」打开开关、复制配对码发给 Muse，Muse 就能在这台电脑打开店铺后台读数（只打开+读数，高风险动作拒绝，指令加密经中继转发，默认关）",
-  "sha256": "d083f360729377a6a02214019d0c83d897e81c22e41a8551588dc00cd6dd778a",
-  "size": 122087283,
-  "url": "https://github.com/Xander-zxx/infinity-updates/releases/download/v1.4.7/infinity-Setup-1.4.7.exe",
-  "version": "1.4.7"
+  "notes": "v1.4.8：Muse 远程操控加操作功能——给 AI 账号发消息等回复、按文字点击、填输入框；高风险动作（付款/退款/发布/删除/提现/投稿/输密码验证码）一律拒绝，多匹配不乱点。开关和配对码保持原样，更新后不用重新配对",
+  "sha256": "ac4413a79dfc0395f93a6b0c3d742f42157a4c8aee5082604295ce1e6081eca5",
+  "size": 122090575,
+  "url": "https://github.com/Xander-zxx/infinity-updates/releases/download/v1.4.8/infinity-Setup-1.4.8.exe",
+  "version": "1.4.8"
 }
