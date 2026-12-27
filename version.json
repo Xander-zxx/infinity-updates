@@ -1,24 +1,24 @@
 {
   "delta": {
-    "asarSha256": "242cf7e51906d92f8d3d27a8d7a08659026988016eb63dc4863c5c9fcfb8fc30",
-    "from": "1.4.7",
+    "asarSha256": "0fe0eb9e6617332668c8011ee2c1987fe6bd07aeb1f269b9ce2b5811d3b81a6d",
+    "from": "1.4.8",
     "mirrors": [
       "https://gh-proxy.org/",
       "https://gh-proxy.com/",
       "https://ghproxy.net/"
     ],
-    "sha256": "9caa22e0d1bf47aabc4d7f9d41e78d05509ddbf6c48752960613724fc43cf324",
-    "size": 532559,
-    "url": "https://github.com/Xander-zxx/infinity-updates/releases/download/v1.4.8/infinity-delta-1.4.7-1.4.8.zip"
+    "sha256": "512826a16054a006ea7a5ba5db71a5fc336d818e8bdf3f888ebcb2cf976d0d73",
+    "size": 611338,
+    "url": "https://github.com/Xander-zxx/infinity-updates/releases/download/v1.4.9/infinity-delta-1.4.8-1.4.9.zip"
   },
   "mirrors": [
     "https://gh-proxy.org/",
     "https://gh-proxy.com/",
     "https://ghproxy.net/"
   ],
-  "notes": "v1.4.8：Muse 远程操控加操作功能——给 AI 账号发消息等回复、按文字点击、填输入框；高风险动作（付款/退款/发布/删除/提现/投稿/输密码验证码）一律拒绝，多匹配不乱点。开关和配对码保持原样，更新后不用重新配对",
-  "sha256": "ac4413a79dfc0395f93a6b0c3d742f42157a4c8aee5082604295ce1e6081eca5",
-  "size": 122090575,
-  "url": "https://github.com/Xander-zxx/infinity-updates/releases/download/v1.4.8/infinity-Setup-1.4.8.exe",
-  "version": "1.4.8"
+  "notes": "v1.4.9：群聊加 CLI 成员（豆包 / WorkBuddy / MiniMax，可与网页账号混群）；群聊输出只留正文、剥界面杂字；你的气泡只留文字；@谁只谁回；群内可改成员名字（外面名字不变）；平时续同一对话，你点新建才新建；并行只发你的原文、接力带上一个 AI 的话；全部账号可隐藏/展开；白边改淡边。MiniMax 需先在电脑装好登录签到",
+  "sha256": "fe3997f73c34da3ab408c28fc3167fb747b29fa1bb990518e208bf1a973ffd51",
+  "size": 122166626,
+  "url": "https://github.com/Xander-zxx/infinity-updates/releases/download/v1.4.9/infinity-Setup-1.4.9.exe",
+  "version": "1.4.9"
 }
