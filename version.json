@@ -1,24 +1,24 @@
 {
   "delta": {
-    "asarSha256": "7388a749e7c815ee2f4bfedcaecc0fa09d9c6540fcba60ab5bd646aa8c907cd5",
-    "from": "1.4.9",
+    "asarSha256": "9ddaefcb59a375cec8d69660cf7f2a1b4361dbe4b42daaedf15d734c3e5e5348",
+    "from": "1.5.0",
     "mirrors": [
       "https://gh-proxy.org/",
       "https://gh-proxy.com/",
       "https://ghproxy.net/"
     ],
-    "sha256": "28044c6a10ca42cd9a83c79f86b4f9d17fa9aae48e76dba228d199fb461df7fa",
-    "size": 619037,
-    "url": "https://github.com/Xander-zxx/infinity-updates/releases/download/v1.5.0/infinity-delta-1.4.9-1.5.0.zip"
+    "sha256": "db2b08f3900c1acaafd9db629bf717443f35e2acf21fcdd59638b4d7e6e20473",
+    "size": 621243,
+    "url": "https://github.com/Xander-zxx/infinity-updates/releases/download/v1.5.1/infinity-delta-1.5.0-1.5.1.zip"
   },
   "mirrors": [
     "https://gh-proxy.org/",
     "https://gh-proxy.com/",
     "https://ghproxy.net/"
   ],
-  "notes": "v1.5.0：指挥模式只发指挥官；豆包/WorkBuddy/MiniMax CLI 专用目录不抢会话、输出只留正文；Grok/Gemini/豆包网页杂字剥干净；气泡 Markdown 渲染不露星号；运行中发送箭头变正方形停止；Muse 回复抓取兜底",
-  "sha256": "47ca8f81f885d5ee38e3005648acfa018400a40ca85f0057e5f35f5754f6d8ad",
-  "size": 122172184,
-  "url": "https://github.com/Xander-zxx/infinity-updates/releases/download/v1.5.0/infinity-Setup-1.5.0.exe",
-  "version": "1.5.0"
+  "notes": "v1.5.1：CLI 成员改结构化输出取正文，英文提示行/日志行不进气泡；发送前 CLI 体检；WorkBuddy 专用目录自动新建重试；Grok 只发原文不拼指令",
+  "sha256": "55eec1af04bcbd991a0e410938a31540c1036a73cf68e401f52a5a79fcd4b8cf",
+  "size": 122173855,
+  "url": "https://github.com/Xander-zxx/infinity-updates/releases/download/v1.5.1/infinity-Setup-1.5.1.exe",
+  "version": "1.5.1"
 }
