@@ -1,24 +1,24 @@
 {
   "delta": {
-    "asarSha256": "0fe0eb9e6617332668c8011ee2c1987fe6bd07aeb1f269b9ce2b5811d3b81a6d",
-    "from": "1.4.8",
+    "asarSha256": "7388a749e7c815ee2f4bfedcaecc0fa09d9c6540fcba60ab5bd646aa8c907cd5",
+    "from": "1.4.9",
     "mirrors": [
       "https://gh-proxy.org/",
       "https://gh-proxy.com/",
       "https://ghproxy.net/"
     ],
-    "sha256": "512826a16054a006ea7a5ba5db71a5fc336d818e8bdf3f888ebcb2cf976d0d73",
-    "size": 611338,
-    "url": "https://github.com/Xander-zxx/infinity-updates/releases/download/v1.4.9/infinity-delta-1.4.8-1.4.9.zip"
+    "sha256": "28044c6a10ca42cd9a83c79f86b4f9d17fa9aae48e76dba228d199fb461df7fa",
+    "size": 619037,
+    "url": "https://github.com/Xander-zxx/infinity-updates/releases/download/v1.5.0/infinity-delta-1.4.9-1.5.0.zip"
   },
   "mirrors": [
     "https://gh-proxy.org/",
     "https://gh-proxy.com/",
     "https://ghproxy.net/"
   ],
-  "notes": "v1.4.9：群聊加 CLI 成员（豆包 / WorkBuddy / MiniMax，可与网页账号混群）；群聊输出只留正文、剥界面杂字；你的气泡只留文字；@谁只谁回；群内可改成员名字（外面名字不变）；平时续同一对话，你点新建才新建；并行只发你的原文、接力带上一个 AI 的话；全部账号可隐藏/展开；白边改淡边。MiniMax 需先在电脑装好登录签到",
-  "sha256": "fe3997f73c34da3ab408c28fc3167fb747b29fa1bb990518e208bf1a973ffd51",
-  "size": 122166626,
-  "url": "https://github.com/Xander-zxx/infinity-updates/releases/download/v1.4.9/infinity-Setup-1.4.9.exe",
-  "version": "1.4.9"
+  "notes": "v1.5.0：指挥模式只发指挥官；豆包/WorkBuddy/MiniMax CLI 专用目录不抢会话、输出只留正文；Grok/Gemini/豆包网页杂字剥干净；气泡 Markdown 渲染不露星号；运行中发送箭头变正方形停止；Muse 回复抓取兜底",
+  "sha256": "47ca8f81f885d5ee38e3005648acfa018400a40ca85f0057e5f35f5754f6d8ad",
+  "size": 122172184,
+  "url": "https://github.com/Xander-zxx/infinity-updates/releases/download/v1.5.0/infinity-Setup-1.5.0.exe",
+  "version": "1.5.0"
 }
